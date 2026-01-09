@@ -61,9 +61,29 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="xtitle is-1 publication-title" style="font-size: 45px;">GlobalPaint: Spatiotemporal Coherent Video Outpainting with
+            <h1 class="xtitle is-1 publication-title" style="font-size: 35px;">GlobalPaint: Spatiotemporal Coherent Video Outpainting with
                 Global Feature Guidance</h1>
-            <div class="is-size-5 publication-authors">
+            <div class="is-size-2 publication-authors">
+
+              <span class="author-block">Yueming Pan<sup>1,2*</sup>,</span>
+              <span class="author-block">Ruoyu Feng<sup>3</sup>,</span>
+              <span class="author-block">Jianmin Bao<sup>2</sup>,</span>
+              <span class="author-block">Chong Luo<sup>2†</sup>,</span>
+              <span class="author-block">Nanning Zheng<sup>1†</sup></span>
+            </div>
+
+            <div class="is-size-2 publication-authors affiliations">
+              <span class="author-block">
+                ¹State Key Laboratory of Human-Machine Hybrid Augmented Intelligence, Institute of Artificial Intelligence and Robotics, Xi'an Jiaotong University&nbsp;&nbsp;&nbsp;
+                ²Microsoft Research Asia&nbsp;&nbsp;&nbsp;
+                ³University of Science and Technology of China
+              </span>
+            </div>
+
+            <div class="is-size-6 publication-authors" style="margin-top: 0.5rem;">
+              <small><sup>*</sup>This work was performed during Yueming Pan's internship at MSRA <sup>†</sup>Corresponding author</small>
+            </div>
+
             </div>
             <br>
           </div>
@@ -84,7 +104,7 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Video outpainting, the process of filling in missing regions at the edges of videos based on existing context, poses substantial challenges in maintaining both local and global coherence. In this paper, we introduce GlobalPaint, a novel approach for video outpainting. GlobalPaint adopts a hierarchical processing framework and employs a diffusion-based model enriched with Enhanced Spatiotemporal (EST) modules and guided by global features. Our EST modules extend pretrained spatial layers by incorporating 3D windowed attention layers alongside conventional 1D temporal layers, ensuring seamless frame transitions for local coherence. To enhance global coherence, GlobalPaint efficiently distills OpenCLIP features into manageable global features, integrating them into the outpainting process through cross-attention operations. Comprehensive evaluations on benchmark datasets demonstrate that GlobalPaint surpasses state-of-the-art models in terms of both image quality and motion naturalness. This work establishes a new benchmark in video outpainting, pushing the boundaries of the state-of-the-art in this field.
+            Video outpainting extends a video beyond its original boundaries by synthesizing missing border content. Compared with image outpainting, it requires not only per-frame spatial plausibility but also long-range temporal coherence, especially when outpainted content becomes visible across time under camera or object motion. We propose \textit{GlobalPaint}, a diffusion-based framework for spatiotemporal coherent video outpainting. Our approach adopts a hierarchical pipeline that first outpaints key frames and then completes intermediate frames via an interpolation model conditioned on the completed boundaries, reducing error accumulation in sequential processing. At the model level, we augment a pretrained image inpainting backbone with (i) an Enhanced Spatial-Temporal module featuring 3D windowed attention for stronger spatiotemporal interaction, and (ii) global feature guidance that distills OpenCLIP features from observed regions across all frames into compact global tokens using a dedicated extractor. Comprehensive evaluations on benchmark datasets demonstrate improved reconstruction quality and more natural motion compared to prior methods.
         </div>
       </div>
     </div>
